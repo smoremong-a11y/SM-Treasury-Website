@@ -1,0 +1,8 @@
+User-agent: *
+Allow: /
+
+# Enquiries are submitted through the form on contact.html.
+# The table API endpoint is not intended for indexing.
+Disallow: /tables/
+
+Sitemap: https://smtreasuryadvisory.com/sitemap.xml

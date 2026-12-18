@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact | S.M. Treasury Advisory Services</title>
+<meta name="description" content="Request a treasury consultation. Initial discussions at no cost, to establish whether independent treasury and financial risk advice would add value to your organisation.">
+<meta name="theme-color" content="#1d212a">
+<link rel="canonical" href="https://smtreasuryadvisory.com/contact.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="S.M. Treasury Advisory Services">
+<meta property="og:title" content="Contact | S.M. Treasury Advisory Services">
+<meta property="og:description" content="Request a treasury consultation. Initial discussions at no cost, to establish whether independent treasury and financial risk advice would add value.">
+<meta property="og:url" content="https://smtreasuryadvisory.com/contact.html">
+<meta property="og:image" content="https://smtreasuryadvisory.com/images/sm-treasury-logo.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<link rel="icon" href="images/sm-treasury-logo.jpg">
+</head>
+<body>
+
+<header class="site-header" id="siteHeader">
+  <div class="container header-inner">
+    <a class="brand" href="index.html" aria-label="S.M. Treasury Advisory Services — home">
+      <span class="brand__mark" aria-hidden="true"><img src="images/sm-treasury-logo.jpg" alt=""></span>
+      <span class="brand__divider" aria-hidden="true"></span>
+      <span class="brand__text">
+        <span class="brand__name">S.M. TREASURY</span>
+        <span class="brand__sub">Advisory Services</span>
+      </span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="primaryNav" aria-label="Open navigation menu"><span></span></button>
+    <nav class="nav" id="primaryNav" aria-label="Primary">
+      <ul class="nav__links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="approach.html">Our Approach</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html" aria-current="page">Contact</a></li>
+      </ul>
+      <a class="btn btn--primary nav__cta" href="contact.html">Request a consultation</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="page-head">
+    <div class="container">
+      <p class="crumbs"><a href="index.html">Home</a> &nbsp;/&nbsp; <span>Contact</span></p>
+      <p class="eyebrow">Contact</p>
+      <h1>Start with a conversation</h1>
+      <p class="lead">
+        Tell us briefly about your organisation and the financial issues you are working with. We will
+        respond within two business days to arrange an initial discussion — at no cost and with no
+        obligation.
+      </p>
+    </div>
+  </section>
+
+  <section class="section section--white">
+    <div class="container">
+      <div class="contact-grid">
+
+        <!-- Form -->
+        <div>
+          <h2 style="font-size:clamp(1.5rem,2.4vw,2rem)">Send an enquiry</h2>
+          <p class="lead" style="font-size:.98rem;margin-bottom:1.75rem">
+            Fields marked <span style="color:var(--brass)">*</span> are required.
+          </p>
+
+          <form class="form-card" id="enquiryForm" novalidate>
+            <div class="field-row">
+              <div class="field">
+                <label for="fullName">Full name <span class="req">*</span></label>
+                <input type="text" id="fullName" name="fullName" autocomplete="name" required>
+              </div>
+              <div class="field">
+                <label for="organisation">Organisation <span class="req">*</span></label>
+                <input type="text" id="organisation" name="organisation" autocomplete="organization" required>
+              </div>
+            </div>
+
+            <div class="field-row">
+              <div class="field">
+                <label for="email">Email address <span class="req">*</span></label>
+                <input type="email" id="email" name="email" autocomplete="email" required>
+              </div>
+              <div class="field">
+                <label for="phone">Telephone</label>
+                <input type="tel" id="phone" name="phone" autocomplete="tel">
+              </div>
+            </div>
+
+            <div class="field-row">
+              <div class="field">
+                <label for="role">Your role</label>
+                <select id="role" name="role">
+                  <option value="">Select…</option>
+                  <option>Board member / Director</option>
+                  <option>Chief Executive / General Manager</option>
+                  <option>Finance Director / CFO</option>
+                  <option>Finance Manager</option>
+                  <option>Company Secretary</option>
+                  <option>Other</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="serviceInterest">Area of interest <span class="req">*</span></label>
+                <select id="serviceInterest" name="serviceInterest" required>
+                  <option value="">Select…</option>
+                  <option>Treasury framework &amp; policy</option>
+                  <option>Liquidity &amp; cash flow management</option>
+                  <option>Financial risk identification &amp; mitigation</option>
+                  <option>Banking relationship review</option>
+                  <option>Investment policy &amp; surplus funds</option>
+                  <option>Board reporting &amp; training</option>
+                  <option>Not sure — general discussion</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="message">Brief description of your requirement <span class="req">*</span></label>
+              <textarea id="message" name="message" required
+                placeholder="For example: we have construction facilities with two banks and no formal treasury policy; the board would like an independent review."></textarea>
+            </div>
+
+            <!-- Honeypot: hidden from users, checked before submit -->
+            <div class="field" style="position:absolute;left:-9999px" aria-hidden="true">
+              <label for="website">Website</label>
+              <input type="text" id="website" name="website" tabindex="-1" autocomplete="off">
+            </div>
+
+            <button class="btn btn--primary" type="submit" style="width:100%">
+              Send enquiry
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </button>
+            <div class="form-status" id="formStatus" role="status" aria-live="polite"></div>
+            <p class="form-note">
+              Your information is used only to respond to this enquiry and is treated as confidential.
+              Please do not send facility agreements or sensitive financial documents through this form —
+              we will arrange a secure channel.
+            </p>
+          </form>
+        </div>
+
+        <!-- Details -->
+        <aside>
+          <h2 style="font-size:clamp(1.5rem,2.4vw,2rem)">Contact details</h2>
+          <ul class="contact-list" style="margin-top:1.5rem">
+            <li>
+              <span class="contact-list__label">General enquiries</span>
+              <span class="contact-list__value"><a href="mailto:Office@smtreasuryadvisory.com">Office@smtreasuryadvisory.com</a></span>
+              <p class="contact-list__note">Preferred first point of contact. We respond within two business days.</p>
+            </li>
+            <li>
+              <span class="contact-list__label">Lead consultant</span>
+              <span class="contact-list__value">Solomon Moremong</span>
+              <p class="contact-list__note">Lead Consultant · SM Treasury Advisory Services</p>
+              <p class="contact-list__note" style="margin-top:.5rem">
+                <a href="mailto:Solomon@smtreasuryadvisory.com">Solomon@smtreasuryadvisory.com</a><br>
+                <a href="tel:+26772816250">+267 72816250</a>
+              </p>
+            </li>
+            <li>
+              <span class="contact-list__label">Office</span>
+              <span class="contact-list__value">Gaborone, Botswana</span>
+              <p class="contact-list__note">Monday to Friday, 08:00 – 17:00 (CAT). Meetings by appointment, at our offices or at yours.</p>
+            </li>
+          </ul>
+
+          <div class="panel" style="margin-top:2rem">
+            <div class="panel__head">
+              <strong>What happens next</strong>
+              <span>3 steps</span>
+            </div>
+            <div class="panel__body">
+              <ol class="datalist">
+                <li><span>We review your enquiry and acknowledge it</span><span>Day 1–2</span></li>
+                <li><span>An initial discussion, at no cost</span><span>Week 1</span></li>
+                <li><span>A written scope and proposal if appropriate</span><span>Week 2</span></li>
+              </ol>
+            </div>
+          </div>
+        </aside>
+
+      </div>
+    </div>
+  </section>
+
+  <section class="cta-band">
+    <div class="container cta-band__inner">
+      <div>
+        <h2>Prefer to speak to someone directly?</h2>
+        <p>Call or email and we will arrange a time that suits your board's schedule.</p>
+      </div>
+      <div class="btn-row">
+        <a class="btn btn--brass" href="mailto:Office@smtreasuryadvisory.com">Email us
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </a>
+        <a class="btn btn--ghost-light" href="tel:+26772816250">+267 72816250</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <a class="brand" href="index.html" aria-label="S.M. Treasury Advisory Services — home">
+          <span class="brand__mark" aria-hidden="true"><img src="images/sm-treasury-logo.jpg" alt=""></span>
+          <span class="brand__divider" aria-hidden="true"></span>
+          <span class="brand__text">
+            <span class="brand__name">S.M. TREASURY</span>
+            <span class="brand__sub">Advisory Services</span>
+          </span>
+        </a>
+        <p>Independent treasury and financial risk advisory for organisations that do not carry an in-house treasury function.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Services</h4>
+        <ul>
+          <li><a href="services.html#framework">Treasury framework &amp; policy</a></li>
+          <li><a href="services.html#liquidity">Liquidity &amp; cash flow</a></li>
+          <li><a href="services.html#risk">Financial risk mitigation</a></li>
+          <li><a href="services.html#banking">Banking relationships</a></li>
+          <li><a href="services.html#investment">Investment &amp; surplus funds</a></li>
+          <li><a href="services.html#governance">Board reporting</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Practice</h4>
+        <ul>
+          <li><a href="about.html">About S.M. Treasury</a></li>
+          <li><a href="approach.html">Our approach</a></li>
+          <li><a href="approach.html#faq">Common questions</a></li>
+          <li><a href="contact.html">Contact us</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <ul>
+          <li><a href="mailto:Office@smtreasuryadvisory.com">Office@smtreasuryadvisory.com</a></li>
+          <li><a href="mailto:Solomon@smtreasuryadvisory.com">Solomon@smtreasuryadvisory.com</a></li>
+          <li><a href="tel:+26772816250">+267 72816250</a></li>
+          <li><a href="contact.html">Gaborone, Botswana</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>&copy; <span id="year">2025</span> S.M. Treasury Advisory Services. All rights reserved.</span>
+      <span>Treasury advisory · Financial risk management · Policy &amp; governance</span>
+    </div>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
